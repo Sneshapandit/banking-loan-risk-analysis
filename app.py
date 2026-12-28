@@ -61,7 +61,7 @@ selected = loans[
 ] if branches or types else loans
 
 total = summarise(selected)
-cards = st.columns(6)
+cards = st.columns(3) + st.columns(3)
 cards[0].metric("Loans", f"{total['loans']:.0f}")
 cards[1].metric("Disbursed", f"₹{total['disbursed'] / 100:.2f} cr")
 cards[2].metric("Overdue", f"₹{total['overdue']:.2f} lakh")
