@@ -2,6 +2,8 @@
 
 Analysis of a 160-loan portfolio across four branches (Delhi, Jaipur, Mumbai, Pune) and four loan types (Business, Education, Personal, Vehicle), as on 30 November 2026.
 
+**Live dashboard:** https://banking-loan-risk.streamlit.app
+
 **Question:** the bank has an additional ₹2 crore to lend. Which branches and loan types should get it, where should lending rules be tightened, and where should recovery come first?
 
 ![Executive summary](images/executive_summary.png)
@@ -53,6 +55,7 @@ The held-back amount is released only if Jaipur stays at 95% collection or highe
 | `cleaning.ipynb` | Data cleaning and the final loan dataset |
 | `cleaned_*.csv`, `final_loan_dataset.csv` | Cleaned data |
 | `loan_analysis.sql`, `sql_analysis.ipynb` | SQL queries and their results |
+| `app.py` | Web dashboard: `pip install -r requirements.txt`, then `streamlit run app.py` |
 | `dashboard/Banking_Loan_Risk_Dashboard.pbix` | Five-page Power BI dashboard |
 | `dashboard/Banking_Loan_Risk_Dashboard_Single_Page.pbix` | Single-page Power BI dashboard |
 
@@ -68,4 +71,4 @@ In Power BI Desktop, use Ctrl + click on the dashboard's page menu.
 
 ## Tools
 
-Python (pandas), SQL (SQLite), Power BI
+Python (pandas), SQL (SQLite), Power BI, Streamlit
